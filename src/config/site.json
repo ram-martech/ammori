@@ -8,8 +8,9 @@
   "payment": {
     "_readme": "Customers pay by UPI only after you confirm their order on WhatsApp. upiNumber is the UPI-linked mobile number. Add upiId (e.g. name@bank) and upiQrImage (e.g. images/upi-qr.png in the public folder) when you have them; leave empty to hide.",
     "upiNumber": "9344082616",
-    "upiId": "",
-    "upiQrImage": "",
+    "upiId": "sujatha.sujju56@okhdfcbank",
+    "payeeName": "AMMORI",
+    "upiQrImage": "images/upi-qr.png",
     "apps": "GPay, PhonePe or Paytm"
   },
   "instagramHandle": "",

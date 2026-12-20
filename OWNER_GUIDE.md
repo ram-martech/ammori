@@ -39,7 +39,7 @@ Also in `site.json`, under `"payment"`:
 
 * The site does not take payments. Customers see these details on the Cart and Contact pages, and the WhatsApp order message says they will pay by UPI after you confirm.
 * **upiId**: add the full UPI ID (for example `name@okaxis`, exactly as shown in GPay/PhonePe) if you want it shown too.
-* **upiQrImage**: upload your UPI QR code to `public/images/upi-qr.png` and set `"upiQrImage": "images/upi-qr.png"`.
+* **upiQrImage**: the QR code at `public/images/upi-qr.png` is made from `upiId`. If the UPI ID changes, ask Claude to regenerate it (`node design/gen-upi-qr.mjs`), or upload the QR from your UPI app over that file.
 * Leave a value as `""` to hide it.
 
 ## 2. Change a price

@@ -16,7 +16,17 @@ export default function PaymentInfo() {
         {p.upiId && <div className="flex gap-2"><dt className="font-semibold">UPI ID:</dt><dd className="font-bold text-chilli">{p.upiId}</dd></div>}
       </dl>
       {p.apps && <p className="mt-1 text-xs text-maroon/65">{p.apps}</p>}
-      {p.upiQrImage && <img src={p.upiQrImage} alt="UPI QR code" className="mt-3 w-40 rounded-lg ring-1 ring-maroon/15" />}
+      {p.upiQrImage && (
+        <figure className="mt-3">
+          <img src={p.upiQrImage} alt={`UPI QR code for ${p.upiId || p.upiNumber}`} className="w-44 rounded-lg ring-1 ring-maroon/15" />
+          <figcaption className="mt-1 text-xs text-maroon/65">Scan with any UPI app and enter the confirmed amount.</figcaption>
+        </figure>
+      )}
+      {p.upiId && (
+        <a href={`upi://pay?pa=${p.upiId}&pn=${encodeURIComponent(p.payeeName || site.brandName)}&cu=INR`} className="btn-ghost mt-3 sm:hidden">
+          <IndianRupee size={16} /> Open UPI app
+        </a>
+      )}
     </div>
   )
 }
