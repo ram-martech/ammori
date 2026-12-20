@@ -1,0 +1,16 @@
+{
+  "_readme": "Business settings. Edit these values, commit, and the site redeploys. Leave a value as an empty string until you have the real one; the site hides or disables anything that is not set. See OWNER_GUIDE.md.",
+  "brandName": "AMMORI",
+  "tagline": "A Little Taste of Home.",
+  "secondaryTagline": "Recipes from Her Kitchen. Memories in Every Jar.",
+  "whatsappNumber": "919344082616",
+  "_whatsappNumberFormat": "Country code + number, digits only. Example format: 919XXXXXXXXX (91 for India). Set on 2026-12-20.",
+  "instagramHandle": "",
+  "email": "",
+  "city": "Chennai, Tamil Nadu",
+  "roots": "Vizag, Andhra Pradesh",
+  "currencySymbol": "₹",
+  "deliveryNote": "Delivery charges depend on your location and are confirmed by us on WhatsApp before you pay.",
+  "showPlaceholderNotice": true,
+  "reviews": []
+}

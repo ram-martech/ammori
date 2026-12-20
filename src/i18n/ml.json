@@ -1,0 +1,13 @@
+{
+  "_status": "DRAFT - needs native Malayalam speaker review before launch",
+  "nav.home": "ഹോം", "nav.shop": "അച്ചാറുകൾ", "nav.about": "ഞങ്ങളുടെ കഥ", "nav.contact": "ബന്ധപ്പെടുക", "nav.cart": "ഓർഡർ",
+  "hero.title": "വീടിന്റെ ഒരു ചെറിയ രുചി.",
+  "hero.subtitle": "അവളുടെ അടുക്കളയിലെ പാചകക്കുറിപ്പുകൾ. ഓരോ ഭരണിയിലും ഓർമ്മകൾ.",
+  "cta.shop": "അച്ചാറുകൾ കാണുക", "cta.whatsapp": "വാട്ട്സ്ആപ്പിൽ ഓർഡർ ചെയ്യുക",
+  "filter.all": "എല്ലാം", "filter.veg": "വെജ്", "filter.nonveg": "നോൺ-വെജ്",
+  "shop.title": "ഞങ്ങളുടെ അച്ചാറുകൾ",
+  "product.size": "ഭരണിയുടെ വലിപ്പം", "product.qty": "എണ്ണം", "product.add": "ഓർഡറിൽ ചേർക്കുക", "product.ingredients": "ചേരുവകൾ", "product.spice": "എരിവ്",
+  "veg": "സസ്യാഹാരം", "nonveg": "മാംസാഹാരം",
+  "cart.title": "നിങ്ങളുടെ ഓർഡർ", "cart.name": "നിങ്ങളുടെ പേര്", "cart.mobile": "മൊബൈൽ നമ്പർ", "cart.address": "ഡെലിവറി വിലാസം",
+  "lang.label": "ഭാഷ"
+}

@@ -1,0 +1,13 @@
+{
+  "_status": "DRAFT - needs native Hindi speaker review before launch",
+  "nav.home": "होम", "nav.shop": "अचार", "nav.about": "हमारी कहानी", "nav.contact": "संपर्क", "nav.cart": "ऑर्डर",
+  "hero.title": "घर का थोड़ा सा स्वाद।",
+  "hero.subtitle": "उसकी रसोई की विधियाँ। हर जार में यादें।",
+  "cta.shop": "अचार देखें", "cta.whatsapp": "व्हाट्सऐप पर ऑर्डर करें",
+  "filter.all": "सभी", "filter.veg": "शाकाहारी", "filter.nonveg": "मांसाहारी",
+  "shop.title": "हमारे अचार",
+  "product.size": "जार का आकार", "product.qty": "मात्रा", "product.add": "ऑर्डर में जोड़ें", "product.ingredients": "सामग्री", "product.spice": "तीखापन",
+  "veg": "शाकाहारी", "nonveg": "मांसाहारी",
+  "cart.title": "आपका ऑर्डर", "cart.name": "आपका नाम", "cart.mobile": "मोबाइल नंबर", "cart.address": "डिलीवरी पता",
+  "lang.label": "भाषा"
+}

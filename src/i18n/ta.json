@@ -1,0 +1,13 @@
+{
+  "_status": "DRAFT - needs native Tamil speaker review before launch",
+  "nav.home": "முகப்பு", "nav.shop": "ஊறுகாய்கள்", "nav.about": "எங்கள் கதை", "nav.contact": "தொடர்பு", "nav.cart": "ஆர்டர்",
+  "hero.title": "வீட்டின் சுவை கொஞ்சம்.",
+  "hero.subtitle": "அவளின் சமையலறை செய்முறைகள். ஒவ்வொரு ஜாடியிலும் நினைவுகள்.",
+  "cta.shop": "ஊறுகாய்களைப் பாருங்கள்", "cta.whatsapp": "வாட்ஸ்அப்பில் ஆர்டர் செய்யுங்கள்",
+  "filter.all": "அனைத்தும்", "filter.veg": "சைவம்", "filter.nonveg": "அசைவம்",
+  "shop.title": "எங்கள் ஊறுகாய்கள்",
+  "product.size": "ஜாடி அளவு", "product.qty": "எண்ணிக்கை", "product.add": "ஆர்டரில் சேர்க்கவும்", "product.ingredients": "தேவையான பொருட்கள்", "product.spice": "காரம்",
+  "veg": "சைவம்", "nonveg": "அசைவம்",
+  "cart.title": "உங்கள் ஆர்டர்", "cart.name": "உங்கள் பெயர்", "cart.mobile": "மொபைல் எண்", "cart.address": "டெலிவரி முகவரி",
+  "lang.label": "மொழி"
+}

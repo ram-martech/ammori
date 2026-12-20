@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-cream text-maroon font-sans antialiased; }
+  h1, h2, h3 { @apply font-display text-chilli; letter-spacing: 0.01em; }
+  :focus-visible { @apply outline-none ring-2 ring-turmeric ring-offset-2 ring-offset-cream; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-chilli text-cream hover:bg-chilli-dark; }
+  .btn-whatsapp { @apply btn bg-leaf text-cream hover:bg-[#435638]; }
+  .btn-ghost { @apply btn border border-maroon/25 text-maroon hover:bg-cream-deep; }
+  .eyebrow { @apply font-serif text-xs font-semibold uppercase tracking-[0.2em] text-leaf; }
+  .field { @apply w-full rounded-xl border border-maroon/20 bg-cream-paper px-4 py-3 text-base text-maroon placeholder:text-maroon/40 focus:border-chilli focus:outline-none focus:ring-2 focus:ring-turmeric/60; }
+  .card { @apply rounded-2xl bg-cream-paper ring-1 ring-maroon/10; }
+  /* hand-drawn feel divider: a row of mustard-seed dots */
+  .seed-rule { background-image: radial-gradient(circle, #E5B642 1.4px, transparent 1.6px); background-size: 12px 6px; background-repeat: repeat-x; background-position: center; height: 6px; }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="AMMORI">
+  <defs><clipPath id="c"><circle cx="120" cy="120" r="108"/></clipPath></defs>
+  <circle cx="120" cy="120" r="116" fill="#F5EBDD" stroke="#8E3027" stroke-width="5"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#E5B642" stroke-width="2.4" stroke-dasharray="0.1 6.2" stroke-linecap="round"/>
+  <g clip-path="url(#c)" stroke="#612C2A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- mango leaf + raw mango -->
+    <path d="M78 96 C60 76 64 52 90 42 C98 64 94 84 78 96 Z" fill="#526647"/>
+    <path d="M78 96 C82 78 86 60 90 42" fill="none" stroke-width="1.5"/>
+    <path d="M56 112 C46 92 58 72 78 76 C94 80 98 98 90 112 C82 124 62 124 56 112 Z" fill="#E5B642"/>
+    <path d="M64 88 C60 94 60 100 62 104" fill="none" stroke="#FFF6E2" stroke-width="2.6"/>
+    <!-- red chilli -->
+    <path d="M152 70 C170 62 192 70 204 94 C206 99 201 101 198 97 C186 82 170 78 154 82 Z" fill="#8E3027"/>
+    <path d="M152 70 C146 72 146 80 154 82 Z" fill="#526647"/>
+    <path d="M149 76 C143 74 139 70 138 64" fill="none" stroke="#526647" stroke-width="3"/>
+    <path d="M166 70 C176 70 186 76 192 84" fill="none" stroke="#C9584B" stroke-width="2.2"/>
+    <!-- green chilli -->
+    <path d="M160 98 C178 96 194 106 198 128 C199 133 194 134 192 130 C186 114 174 108 160 110 Z" fill="#6E8A5E"/>
+    <path d="M160 98 C154 100 154 108 160 110 Z" fill="#526647"/>
+    <path d="M157 104 C151 104 147 100 145 95" fill="none" stroke="#526647" stroke-width="3"/>
+    <!-- jaadi -->
+    <path d="M103 90 L103 95 C103 101 84 106 76 122 C67 140 70 166 82 180 C90 190 98 194 106 196 L134 196 C142 194 150 190 158 180 C170 166 173 140 164 122 C156 106 137 101 137 95 L137 90 Z" fill="#EAD5B5"/>
+    <path d="M71 148 C72 162 76 172 82 180 C90 190 98 194 106 196 L134 196 C142 194 150 190 158 180 C164 172 168 162 169 148 C162 152 158 160 152 156 C146 150 140 160 132 156 C124 151 118 162 110 156 C102 150 96 160 88 154 C82 149 76 152 71 148 Z" fill="#612C2A"/>
+    <path d="M88 122 C83 132 82 144 84 150" fill="none" stroke="#FFF8EC" stroke-width="3.2"/>
+    <!-- cloth tied over the mouth -->
+    <path d="M97 90 C94 76 105 64 120 64 C135 64 146 76 143 90 L148 100 L140 96 L132 102 L124 96 L116 102 L108 96 L100 102 L92 100 Z" fill="#8E3027"/>
+    <path d="M98 87 C110 91 130 91 142 87" fill="none" stroke="#E5B642" stroke-width="3.2"/>
+    <path d="M120 90 C116 96 114 100 116 104 M120 90 C124 96 126 100 124 104" fill="none" stroke="#E5B642" stroke-width="2.2"/>
+    <!-- hands -->
+    <g fill="#C68A5C">
+      <path d="M58 240 L64 198 C56 188 48 170 48 152 C48 143 57 141 61 149 L72 170 C80 183 92 190 107 195 C118 198 120 209 111 211 L97 212 L100 240 Z"/>
+      <path d="M182 240 L176 198 C184 188 192 170 192 152 C192 143 183 141 179 149 L168 170 C160 183 148 190 133 195 C122 198 120 209 129 211 L143 212 L140 240 Z"/>
+    </g>
+    <path d="M53 160 C57 168 61 174 66 179 M51 172 C55 180 59 186 64 190" fill="none" stroke-width="1.5"/>
+    <path d="M187 160 C183 168 179 174 174 179 M189 172 C185 180 181 186 176 190" fill="none" stroke-width="1.5"/>
+    <path d="M92 196 C98 201 104 203 110 203" fill="none" stroke-width="1.5"/>
+    <path d="M148 196 C142 201 136 203 130 203" fill="none" stroke-width="1.5"/>
+    <!-- glass bangles -->
+    <path d="M61 213 Q80 220 99 215" fill="none" stroke="#E5B642" stroke-width="5"/>
+    <path d="M60 223 Q80 230 100 225" fill="none" stroke="#8E3027" stroke-width="4"/>
+    <path d="M179 213 Q160 220 141 215" fill="none" stroke="#E5B642" stroke-width="5"/>
+    <path d="M180 223 Q160 230 140 225" fill="none" stroke="#526647" stroke-width="4"/>
+  </g>
+  <g fill="#612C2A">
+    <circle cx="113" cy="223" r="2.3"/><circle cx="127" cy="223" r="2.3"/><circle cx="120" cy="230" r="2.3"/><circle cx="120" cy="217" r="1.8"/>
+  </g>
+</svg>

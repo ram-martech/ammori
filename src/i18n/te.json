@@ -1,0 +1,13 @@
+{
+  "_status": "DRAFT - needs native Telugu speaker review before launch",
+  "nav.home": "హోమ్", "nav.shop": "పచ్చళ్ళు", "nav.about": "మా కథ", "nav.contact": "సంప్రదించండి", "nav.cart": "ఆర్డర్",
+  "hero.title": "ఇంటి రుచి కొంచెం.",
+  "hero.subtitle": "ఆమె వంటింటి వంటకాలు. ప్రతి జాడీలో జ్ఞాపకాలు.",
+  "cta.shop": "పచ్చళ్ళు చూడండి", "cta.whatsapp": "వాట్సాప్‌లో ఆర్డర్ చేయండి",
+  "filter.all": "అన్నీ", "filter.veg": "శాకాహారం", "filter.nonveg": "మాంసాహారం",
+  "shop.title": "మా పచ్చళ్ళు",
+  "product.size": "జాడీ పరిమాణం", "product.qty": "సంఖ్య", "product.add": "ఆర్డర్‌కు చేర్చండి", "product.ingredients": "పదార్థాలు", "product.spice": "కారం",
+  "veg": "శాకాహారం", "nonveg": "మాంసాహారం",
+  "cart.title": "మీ ఆర్డర్", "cart.name": "మీ పేరు", "cart.mobile": "మొబైల్ నంబర్", "cart.address": "డెలివరీ చిరునామా",
+  "lang.label": "భాష"
+}

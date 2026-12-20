@@ -1,0 +1,13 @@
+{
+  "_status": "DRAFT - needs native Kannada speaker review before launch",
+  "nav.home": "ಮುಖಪುಟ", "nav.shop": "ಉಪ್ಪಿನಕಾಯಿಗಳು", "nav.about": "ನಮ್ಮ ಕಥೆ", "nav.contact": "ಸಂಪರ್ಕಿಸಿ", "nav.cart": "ಆರ್ಡರ್",
+  "hero.title": "ಮನೆಯ ರುಚಿ ಸ್ವಲ್ಪ.",
+  "hero.subtitle": "ಅವಳ ಅಡುಗೆಮನೆಯ ಪಾಕವಿಧಾನಗಳು. ಪ್ರತಿ ಜಾಡಿಯಲ್ಲೂ ನೆನಪುಗಳು.",
+  "cta.shop": "ಉಪ್ಪಿನಕಾಯಿಗಳನ್ನು ನೋಡಿ", "cta.whatsapp": "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಆರ್ಡರ್ ಮಾಡಿ",
+  "filter.all": "ಎಲ್ಲಾ", "filter.veg": "ಸಸ್ಯಾಹಾರ", "filter.nonveg": "ಮಾಂಸಾಹಾರ",
+  "shop.title": "ನಮ್ಮ ಉಪ್ಪಿನಕಾಯಿಗಳು",
+  "product.size": "ಜಾಡಿ ಗಾತ್ರ", "product.qty": "ಸಂಖ್ಯೆ", "product.add": "ಆರ್ಡರ್‌ಗೆ ಸೇರಿಸಿ", "product.ingredients": "ಪದಾರ್ಥಗಳು", "product.spice": "ಖಾರ",
+  "veg": "ಸಸ್ಯಾಹಾರ", "nonveg": "ಮಾಂಸಾಹಾರ",
+  "cart.title": "ನಿಮ್ಮ ಆರ್ಡರ್", "cart.name": "ನಿಮ್ಮ ಹೆಸರು", "cart.mobile": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ", "cart.address": "ಡೆಲಿವರಿ ವಿಳಾಸ",
+  "lang.label": "ಭಾಷೆ"
+}
