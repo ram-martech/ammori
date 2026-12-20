@@ -35,7 +35,7 @@ export default function Cart() {
     e.preventDefault()
     setTouched(true)
     if (!valid || !hasNumber || available.length === 0) return
-    const message = buildOrderMessage({ brandName: site.brandName, lines: available, customer: form, payment: site.payment })
+    const message = buildOrderMessage({ brandName: site.brandName, lines: available, customer: form, payment: site.payment, deliveryTime: site.deliveryTime })
     window.open(buildWhatsAppLink(site.whatsappNumber, message), '_blank', 'noopener')
   }
 
@@ -131,6 +131,7 @@ export default function Cart() {
               <li>{t('cart.how2')}</li>
               <li>{t('cart.how3')}</li>
               <li>{t('cart.how4')}</li>
+              <li>{t('cart.how5')}</li>
             </ol>
           </div>
           <PaymentInfo />

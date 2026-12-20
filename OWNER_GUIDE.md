@@ -68,6 +68,11 @@ When everything is verified for a product, the list becomes empty: `"placeholder
 
 `false` = shows "Not available right now" and cannot be ordered. `true` = can be ordered.
 
+## 3b. Made fresh to order, and delivery time
+
+* `"madeToOrder": true` shows **Made fresh to order** on that pickle and in the WhatsApp message. It is `true` for the non-veg pickles and `false` for veg ones. Change it per product.
+* The delivery time shown everywhere ("Delivered in 1–2 days") is `"deliveryTime"` in `site.json`.
+
 ## 4. Change the description or ingredients
 
 * `"shortDescription"`: one line on the product card.

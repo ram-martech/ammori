@@ -39,7 +39,7 @@ describe('customer journeys', () => {
 
   it('sold-out products cannot be added', () => {
     renderAt('/product/gongura-prawn-pickle')
-    expect(screen.getByRole('button', { name: /not available right now/i })).toBeDisabled()
+    expect(screen.getByRole('button', { name: /not taking orders right now/i })).toBeDisabled()
   })
 
   it('add products, change quantities, remove, fill details and send a WhatsApp order', async () => {
@@ -75,6 +75,8 @@ describe('customer journeys', () => {
     expect(text).toContain('Andhra Avakaya (Veg), 500g x 2 @ ₹420 = ₹840')
     expect(text).toContain('Estimated total: ₹840')
     expect(text).toContain('Gift wrap please')
+    expect(text).toContain('Expected delivery: about 1–2 days after confirmation.')
+    expect(text).not.toContain('non-veg pickles are made fresh')
     expect(text).toContain('Lakshmi')
     expect(text).toContain('Payment: I will pay by UPI to sujatha.sujju56@okhdfcbank / 9344082616')
     expect(screen.getByTestId('payment-info')).toHaveTextContent('9344082616')

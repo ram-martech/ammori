@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { LANGUAGES, translate, isDraft } from '../i18n'
+import site from '../config/site.json'
 
 const LanguageContext = createContext(null)
 const KEY = 'ammori-lang'
@@ -19,7 +20,7 @@ export function LanguageProvider({ children }) {
     try { localStorage.setItem(KEY, lang) } catch { /* private mode */ }
   }, [lang])
 
-  const value = { lang, setLang, t: (key) => translate(lang, key), draft: isDraft(lang) }
+  const value = { lang, setLang, t: (key) => translate(lang, key).replace('{days}', site.deliveryTime), draft: isDraft(lang) }
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>
 }
 

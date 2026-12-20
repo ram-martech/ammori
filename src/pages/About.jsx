@@ -24,7 +24,7 @@ export default function About() {
           <div className="space-y-4 text-maroon/85">
             <h2 className="text-3xl">Why we started AMMORI</h2>
             <p>Friends and relatives would always ask for "just one more jar". Some had moved far from home and missed the taste of Andhra pickles. Others simply could not find pickles that tasted homemade.</p>
-            <p>So we decided to share them. AMMORI pickles are made at home in small batches, with the same recipes and the same care, and ordered directly from us on WhatsApp.</p>
+            <p>So we decided to share them. AMMORI pickles are made at home with the same recipes and the same care. Our non-veg pickles are cooked fresh only after you order on WhatsApp, and every order reaches you within a day or two.</p>
             <p className="font-serif text-lg italic text-chilli">We hope every jar reminds you of the food your grandmother used to make.</p>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, Check, Minus, Plus, ShoppingBag } from 'lucide-react'
+import { ArrowLeft, Check, Minus, Plus, ShoppingBag, Sprout, Truck } from 'lucide-react'
 import ProductImage from '../components/ProductImage'
 import FoodMark from '../components/FoodMark'
 import SpiceLevel from '../components/SpiceLevel'
@@ -75,7 +75,13 @@ export default function ProductDetail() {
             {added && <Link to="/cart" className="text-sm font-semibold text-chilli hover:underline">View order</Link>}
           </div>
 
-          <dl className="mt-8 divide-y divide-maroon/10 rounded-2xl bg-cream-paper ring-1 ring-maroon/10">
+          {product.madeToOrder ? (
+            <p className="mt-6 flex gap-2 rounded-2xl bg-leaf/10 p-4 text-sm text-leaf"><Sprout size={18} className="mt-0.5 shrink-0" /> <span><b>{t('fresh.short')}.</b> {t('fresh.detail')}</span></p>
+          ) : (
+            <p className="mt-6 flex gap-2 text-sm text-maroon/75"><Truck size={18} className="shrink-0" /> {t('fresh.deliveryOnly')}</p>
+          )}
+
+          <dl className="mt-6 divide-y divide-maroon/10 rounded-2xl bg-cream-paper ring-1 ring-maroon/10">
             {[
               [t('product.ingredients'), product.ingredients.join(', '), 'ingredients'],
               [t('product.allergens'), product.allergens.length ? `Contains ${product.allergens.join(', ')}` : 'To be confirmed', 'allergens'],

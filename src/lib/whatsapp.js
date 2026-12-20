@@ -12,7 +12,7 @@ export function orderTotal(lines) {
 
 // lines: [{ name, category, size, qty, price }]
 // customer: { name, mobile, address, instructions }
-export function buildOrderMessage({ brandName, lines, customer, payment }) {
+export function buildOrderMessage({ brandName, lines, customer, payment, deliveryTime }) {
   const items = lines
     .map((l, i) => {
       const type = l.category === 'nonveg' ? 'Non-veg' : 'Veg'
@@ -37,6 +37,8 @@ export function buildOrderMessage({ brandName, lines, customer, payment }) {
   if (customer.instructions && customer.instructions.trim()) {
     parts.push('', '*Special instructions*', customer.instructions.trim())
   }
+  if (lines.some((l) => l.product && l.product.madeToOrder)) parts.push('', 'I understand the non-veg pickles are made fresh for this order.')
+  if (deliveryTime) parts.push(`Expected delivery: about ${deliveryTime} after confirmation.`)
   const pay = paymentLine(payment)
   if (pay) parts.push('', `Payment: I will pay by ${pay} after you confirm the order.`)
   parts.push('', 'Please confirm availability, delivery charges and the final amount. Thank you!')

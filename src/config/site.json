@@ -18,6 +18,8 @@
   "city": "Chennai, Tamil Nadu",
   "roots": "Vizag, Andhra Pradesh",
   "currencySymbol": "₹",
+  "deliveryTime": "1–2 days",
+  "_deliveryTimeReadme": "Shown across the site: pickles are made fresh after each order and delivered in this time.",
   "deliveryNote": "Delivery charges depend on your location and are confirmed by us on WhatsApp before you pay.",
   "showPlaceholderNotice": true,
   "reviews": []

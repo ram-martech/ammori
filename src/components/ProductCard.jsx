@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Check, Plus } from 'lucide-react'
+import { Check, Plus, Sprout } from 'lucide-react'
 import FoodMark from './FoodMark'
 import SpiceLevel from './SpiceLevel'
 import ProductImage from './ProductImage'
@@ -41,7 +41,10 @@ export default function ProductCard({ product }) {
           </div>
         </div>
         <p className="text-sm text-maroon/80">{product.shortDescription}</p>
-        <SpiceLevel level={product.spiceLevel} />
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <SpiceLevel level={product.spiceLevel} />
+          {product.madeToOrder && <span className="inline-flex items-center gap-1 text-xs font-semibold text-leaf"><Sprout size={13} /> {t('fresh.short')}</span>}
+        </div>
         <div className="mt-auto flex items-end justify-between gap-2 pt-2">
           <div role="radiogroup" aria-label={t('product.size')} className="flex gap-1.5">
             {product.sizes.map((s) => (

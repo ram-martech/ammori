@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, HandHeart, Home as HomeIcon, MessageCircle, Sprout } from 'lucide-react'
+import { ArrowRight, HandHeart, Home as HomeIcon, MessageCircle, Sprout, Truck } from 'lucide-react'
 import hero from '../assets/hero-pickle-making.svg'
 import stamp from '../assets/brand/ammori-stamp.svg'
 import ProductCard from '../components/ProductCard'
@@ -13,7 +13,7 @@ import site from '../config/site.json'
 const WHY = [
   { icon: HomeIcon, title: 'Made at home', body: 'Every jar is prepared by hand in our family kitchen in Chennai, in small batches.' },
   { icon: HandHeart, title: 'Family recipes', body: 'Recipes carried from Vizag, the way they were taught to us: measured by hand and by taste.' },
-  { icon: Sprout, title: 'Made as ordered', body: 'We make what we can make well. If a pickle is out of season or sold out, we tell you honestly.' },
+  { icon: Sprout, title: 'Non-veg made fresh', body: `Chicken, mutton, prawn and fish pickles are cooked only after your order comes in. Every order is delivered in ${site.deliveryTime}.` },
   { icon: MessageCircle, title: 'Talk to us directly', body: 'You order from the family, on WhatsApp. Ask us anything about a pickle before you buy.' },
 ]
 
@@ -31,7 +31,11 @@ export default function Home() {
             <h1 className="mt-3 text-5xl leading-[1.05] sm:text-6xl">{t('hero.title')}</h1>
             <p className="mt-3 font-serif text-xl italic text-maroon/90">{t('hero.subtitle')}</p>
             <p className="mt-5 max-w-md text-maroon/80">{t('hero.body')}</p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <p className="mt-5 inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-full bg-leaf/10 px-4 py-2 text-sm font-semibold text-leaf">
+              <span className="inline-flex items-center gap-1.5"><Sprout size={16} /> {t('fresh.badge')}</span>
+              <span className="inline-flex items-center gap-1.5"><Truck size={16} /> {t('fresh.delivery')}</span>
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
               <Link to="/shop" className="btn-primary">{t('cta.shop')} <ArrowRight size={16} /></Link>
               <WhatsAppButton />
             </div>
@@ -127,7 +131,7 @@ export default function Home() {
       <section className="container-page">
         <div className="relative overflow-hidden rounded-3xl bg-chilli px-6 py-12 text-center text-cream sm:px-12">
           <h2 className="font-display text-3xl text-cream sm:text-4xl">Order the way you'd order from family</h2>
-          <p className="mx-auto mt-3 max-w-xl text-cream/85">Pick your jars, and your order opens as a WhatsApp message to us. We'll confirm availability, delivery charges and payment before anything is final.</p>
+          <p className="mx-auto mt-3 max-w-xl text-cream/85">Pick your jars, and your order opens as a WhatsApp message to us. We confirm availability, delivery charges and the amount, you pay by UPI, and we deliver in {site.deliveryTime}. Non-veg pickles are cooked fresh for your order.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Link to="/shop" className="btn bg-cream text-chilli hover:bg-cream-deep">{t('cta.shop')}</Link>
             <WhatsAppButton className="btn border border-cream/40 text-cream hover:bg-chilli-dark" />

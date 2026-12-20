@@ -17,6 +17,7 @@ describe('catalogue data', () => {
     expect(p.spiceLevel).toBeGreaterThanOrEqual(1)
     expect(p.spiceLevel).toBeLessThanOrEqual(5)
     expect(typeof p.available).toBe('boolean')
+    expect(p.madeToOrder).toBe(p.category === 'nonveg')
     expect(p.sizes.map((s) => s.label)).toEqual(['250g', '500g'])
     p.sizes.forEach((s) => expect(s.price).toBeGreaterThan(0))
     expect(Array.isArray(p.placeholder)).toBe(true)

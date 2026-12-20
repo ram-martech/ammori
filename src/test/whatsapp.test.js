@@ -38,6 +38,14 @@ describe('whatsapp order', () => {
     const m = buildOrderMessage({ brandName: 'AMMORI', lines, customer, payment })
     expect(m).toContain('Payment: I will pay by UPI to 9344082616 (GPay, PhonePe or Paytm) after you confirm the order.')
   })
+  it('mentions fresh preparation only when a made-to-order pickle is in the order', () => {
+    const fresh = [{ ...lines[1], product: { madeToOrder: true } }]
+    const veg = [{ ...lines[0], product: { madeToOrder: false } }]
+    expect(buildOrderMessage({ brandName: 'AMMORI', lines: fresh, customer, deliveryTime: '1–2 days' })).toContain('non-veg pickles are made fresh for this order')
+    const m = buildOrderMessage({ brandName: 'AMMORI', lines: veg, customer, deliveryTime: '1–2 days' })
+    expect(m).not.toContain('made fresh')
+    expect(m).toContain('Expected delivery: about 1–2 days after confirmation.')
+  })
   it('validates Indian mobiles', () => {
     expect(isValidIndianMobile('9876543210')).toBe(true)
     expect(isValidIndianMobile('+91 98765 43210')).toBe(true)
