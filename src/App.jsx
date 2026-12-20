@@ -8,6 +8,7 @@ import About from './pages/About'
 import Contact from './pages/Contact'
 import Brand from './pages/Brand'
 import NotFound from './pages/NotFound'
+import Credits from './pages/Credits'
 import { CartProvider } from './context/CartContext'
 import { LanguageProvider } from './context/LanguageContext'
 
@@ -24,6 +25,7 @@ export function AppRoutes() {
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
         <Route path="brand" element={<Brand />} />
+        <Route path="credits" element={<Credits />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

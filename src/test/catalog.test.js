@@ -22,6 +22,11 @@ describe('catalogue data', () => {
     p.sizes.forEach((s) => expect(s.price).toBeGreaterThan(0))
     expect(Array.isArray(p.placeholder)).toBe(true)
   })
+  it('every photo that is not our own has a full credit', () => {
+    products.filter((p) => p.images.length).forEach((p) => {
+      if (p.imageCredit) for (const k of ['title', 'author', 'license', 'licenseUrl', 'source']) expect(p.imageCredit[k], `${p.id}.${k}`).toBeTruthy()
+    })
+  })
   it('never ships an invented shelf life or FSSAI number, and the WhatsApp number is well formed', () => {
     products.forEach((p) => expect(p.shelfLife).toBe(''))
     expect(site.whatsappNumber).toMatch(/^91[6-9]\d{9}$/)

@@ -35,10 +35,19 @@ export default function ProductDetail() {
     <section className="container-page py-8 sm:py-12">
       <Link to="/shop" className="inline-flex items-center gap-1 text-sm font-semibold text-chilli hover:underline"><ArrowLeft size={16} /> {t('product.back')}</Link>
       <div className="mt-6 grid gap-10 md:grid-cols-2">
-        <div className="card grid place-items-center bg-cream-deep/60 p-8">
-          <ProductImage product={product} size={size} className="h-80 w-auto sm:h-96" />
-          {product.images.length === 0 && <p className="mt-2 text-xs text-maroon/50">Illustration. Product photo coming soon.</p>}
-        </div>
+        {product.images.length > 0 ? (
+          <figure>
+            <ProductImage product={product} photoClassName="card aspect-[4/3] w-full" />
+            {product.imageCredit && product.imageCredit.representative && (
+              <figcaption className="mt-2 text-xs text-maroon/55">Representative image, not an AMMORI jar. Photo: {product.imageCredit.author}, {product.imageCredit.license} (<Link to="/credits" className="underline">credits</Link>).</figcaption>
+            )}
+          </figure>
+        ) : (
+          <div className="card grid place-items-center bg-cream-deep/60 p-8">
+            <ProductImage product={product} size={size} className="h-80 w-auto sm:h-96" />
+            <p className="mt-2 text-xs text-maroon/50">Illustration. Product photo coming soon.</p>
+          </div>
+        )}
         <div>
           <div className="flex items-center gap-2 text-sm font-semibold text-leaf">
             <FoodMark category={product.category} /> {t(product.category)} · {product.region}

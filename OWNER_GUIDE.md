@@ -94,6 +94,8 @@ Leave `"shelfLife": ""` empty until the shelf life is **validated** (for example
 
 The photo then replaces the illustrated jar for that product.
 
+**Representative photos.** Andhra Avakaya, Lemon, Garlic and Gongura currently use free photos from Wikimedia Commons, labelled "Representative image" and credited on the Photo credits page (their licence requires the credit). When you upload your own photo for one of them, save it with the same file name (for example `andhra-avakaya.jpg`) and **delete that product's whole `"imageCredit": {...},` line** so the label and credit disappear.
+
 ## 7. Add a new product
 
 Copy a whole product block, from `{` to the matching `},`, paste it after another product, and change:

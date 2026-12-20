@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { Check, Plus, Sprout } from 'lucide-react'
 import FoodMark from './FoodMark'
 import SpiceLevel from './SpiceLevel'
-import ProductImage from './ProductImage'
+import ProductImage, { hasPhoto } from './ProductImage'
 import { productName, isPlaceholder } from '../lib/catalog'
 import { formatPrice } from '../lib/format'
 import { useCart } from '../context/CartContext'
@@ -25,8 +25,8 @@ export default function ProductCard({ product }) {
 
   return (
     <article className="card group flex flex-col overflow-hidden" data-testid={`product-${product.id}`}>
-      <Link to={`/product/${product.id}`} className="relative block bg-cream-deep/60 px-6 pt-6">
-        <ProductImage product={product} size={size} className="mx-auto h-48 w-auto transition-transform duration-300 group-hover:-translate-y-1" />
+      <Link to={`/product/${product.id}`} className={`relative block bg-cream-deep/60 ${hasPhoto(product) ? '' : 'px-6 pt-6'}`}>
+        <ProductImage product={product} size={size} photoClassName="h-[13.5rem] w-full" className="mx-auto h-48 w-auto transition-transform duration-300 group-hover:-translate-y-1" />
         {!product.available && <span className="absolute left-3 top-3 rounded-full bg-maroon px-2.5 py-1 text-[11px] font-semibold text-cream">{t('product.soldOut')}</span>}
       </Link>
       <div className="flex flex-1 flex-col gap-2 p-4">

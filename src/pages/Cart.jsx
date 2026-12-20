@@ -60,7 +60,7 @@ export default function Cart() {
             {lines.map((l) => (
               <li key={`${l.id}-${l.size}`} className="card flex gap-4 p-3 sm:p-4" data-testid="cart-line">
                 <Link to={`/product/${l.id}`} className="grid w-20 shrink-0 place-items-center rounded-xl bg-cream-deep/60 p-1 sm:w-24">
-                  <ProductImage product={l.product} size={l.size} className="h-24 w-auto" />
+                  <ProductImage product={l.product} size={l.size} className="h-24 w-auto" photoClassName="h-24 w-full rounded-lg" showLabel={false} />
                 </Link>
                 <div className="flex flex-1 flex-col">
                   <div className="flex items-start justify-between gap-2">

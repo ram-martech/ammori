@@ -76,6 +76,7 @@ export default function Layout() {
             <ul className="mt-3 space-y-2">
               {nav.map(([to, label]) => <li key={to}><Link to={to} className="hover:text-turmeric">{label}</Link></li>)}
               <li><Link to="/brand" className="hover:text-turmeric">{t('footer.brand')}</Link></li>
+              <li><Link to="/credits" className="hover:text-turmeric">Photo credits</Link></li>
             </ul>
           </div>
           <div className="text-sm">
