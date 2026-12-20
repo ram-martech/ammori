@@ -1,6 +1,7 @@
 import { Mail, MapPin, MessageCircle } from 'lucide-react'
 import { InstagramIcon } from '../components/Icons'
 import WhatsAppButton from '../components/WhatsAppButton'
+import PaymentInfo from '../components/PaymentInfo'
 import site from '../config/site.json'
 import { normaliseWhatsAppNumber } from '../lib/whatsapp'
 
@@ -28,6 +29,7 @@ export default function Contact() {
           </div>
         ))}
       </div>
+      <div className="mt-8 max-w-xl"><PaymentInfo /></div>
       <div className="mt-8"><WhatsAppButton /></div>
     </section>
   )

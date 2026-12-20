@@ -76,6 +76,8 @@ describe('customer journeys', () => {
     expect(text).toContain('Estimated total: ₹840')
     expect(text).toContain('Gift wrap please')
     expect(text).toContain('Lakshmi')
+    expect(text).toContain('Payment: I will pay by UPI to 9344082616')
+    expect(screen.getByTestId('payment-info')).toHaveTextContent('9344082616')
 
     // customer details are never written to storage
     expect(JSON.stringify(localStorage)).not.toContain('Lakshmi')

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildOrderMessage, buildWhatsAppLink, isValidIndianMobile, normaliseWhatsAppNumber, orderTotal } from '../lib/whatsapp'
+import { buildOrderMessage, buildWhatsAppLink, isValidIndianMobile, normaliseWhatsAppNumber, orderTotal, paymentLine } from '../lib/whatsapp'
 
 const lines = [
   { name: 'Andhra Avakaya', category: 'veg', size: '500g', qty: 2, price: 420 },
@@ -17,7 +17,8 @@ describe('whatsapp order', () => {
     expect(m).toContain('2. Chicken Pickle (Non-veg), 250g x 1 @ ₹380 = ₹380')
     expect(m).toContain('Estimated total: ₹1,220')
     expect(m).toContain('12 Temple St, Chennai 600001')
-    expect(m).toContain('confirm availability, delivery charges and payment')
+    expect(m).toContain('confirm availability, delivery charges and the final amount')
+    expect(m).not.toContain('Payment:')
     expect(m).not.toContain('Special instructions')
   })
   it('includes special instructions when given', () => {
@@ -29,6 +30,13 @@ describe('whatsapp order', () => {
     expect(buildWhatsAppLink('123', 'hi')).toBe('')
     expect(normaliseWhatsAppNumber('+91 90000 00000')).toBe('919000000000')
     expect(buildWhatsAppLink('+91 90000 00000', 'a b')).toBe('https://wa.me/919000000000?text=a%20b')
+  })
+  it('adds the UPI payment line when configured', () => {
+    const payment = { upiNumber: '9344082616', upiId: '', apps: 'GPay, PhonePe or Paytm' }
+    expect(paymentLine(payment)).toBe('UPI to 9344082616 (GPay, PhonePe or Paytm)')
+    expect(paymentLine({ upiNumber: '', upiId: '' })).toBe('')
+    const m = buildOrderMessage({ brandName: 'AMMORI', lines, customer, payment })
+    expect(m).toContain('Payment: I will pay by UPI to 9344082616 (GPay, PhonePe or Paytm) after you confirm the order.')
   })
   it('validates Indian mobiles', () => {
     expect(isValidIndianMobile('9876543210')).toBe(true)

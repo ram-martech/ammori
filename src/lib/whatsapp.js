@@ -12,7 +12,7 @@ export function orderTotal(lines) {
 
 // lines: [{ name, category, size, qty, price }]
 // customer: { name, mobile, address, instructions }
-export function buildOrderMessage({ brandName, lines, customer }) {
+export function buildOrderMessage({ brandName, lines, customer, payment }) {
   const items = lines
     .map((l, i) => {
       const type = l.category === 'nonveg' ? 'Non-veg' : 'Veg'
@@ -37,7 +37,9 @@ export function buildOrderMessage({ brandName, lines, customer }) {
   if (customer.instructions && customer.instructions.trim()) {
     parts.push('', '*Special instructions*', customer.instructions.trim())
   }
-  parts.push('', 'Please confirm availability, delivery charges and payment details. Thank you!')
+  const pay = paymentLine(payment)
+  if (pay) parts.push('', `Payment: I will pay by ${pay} after you confirm the order.`)
+  parts.push('', 'Please confirm availability, delivery charges and the final amount. Thank you!')
   return parts.join('\n')
 }
 
@@ -52,4 +54,12 @@ export function isValidIndianMobile(value) {
   const d = String(value || '').replace(/\D/g, '')
   const local = d.length === 12 && d.startsWith('91') ? d.slice(2) : d.length === 11 && d.startsWith('0') ? d.slice(1) : d
   return /^[6-9]\d{9}$/.test(local)
+}
+
+// "UPI to 9344082616 (GPay, PhonePe or Paytm)" or '' when no UPI details are set.
+export function paymentLine(payment) {
+  if (!payment) return ''
+  const target = [payment.upiId, payment.upiNumber].filter(Boolean).join(' / ')
+  if (!target) return ''
+  return `UPI to ${target}${payment.apps ? ` (${payment.apps})` : ''}`
 }

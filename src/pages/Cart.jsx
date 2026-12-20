@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Minus, Plus, Trash2, MessageCircle, ShieldCheck, Info } from 'lucide-react'
 import ProductImage from '../components/ProductImage'
+import PaymentInfo from '../components/PaymentInfo'
 import FoodMark from '../components/FoodMark'
 import { useCart } from '../context/CartContext'
 import { useLanguage } from '../context/LanguageContext'
@@ -34,7 +35,7 @@ export default function Cart() {
     e.preventDefault()
     setTouched(true)
     if (!valid || !hasNumber || available.length === 0) return
-    const message = buildOrderMessage({ brandName: site.brandName, lines: available, customer: form })
+    const message = buildOrderMessage({ brandName: site.brandName, lines: available, customer: form, payment: site.payment })
     window.open(buildWhatsAppLink(site.whatsappNumber, message), '_blank', 'noopener')
   }
 
@@ -129,8 +130,10 @@ export default function Cart() {
               <li>{t('cart.how1')}</li>
               <li>{t('cart.how2')}</li>
               <li>{t('cart.how3')}</li>
+              <li>{t('cart.how4')}</li>
             </ol>
           </div>
+          <PaymentInfo />
         </div>
       </div>
     </section>

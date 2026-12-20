@@ -27,6 +27,21 @@ File: `src/config/site.json`
 * **instagramHandle**: without the `@`.
 * When everything is real, change `"showPlaceholderNotice": true` to `false` to remove the yellow "Preview" banner.
 
+## 1b. UPI payment details
+
+Also in `site.json`, under `"payment"`:
+
+```json
+"upiNumber": "9344082616",
+"upiId": "",
+"upiQrImage": "",
+```
+
+* The site does not take payments. Customers see these details on the Cart and Contact pages, and the WhatsApp order message says they will pay by UPI after you confirm.
+* **upiId**: add the full UPI ID (for example `name@okaxis`, exactly as shown in GPay/PhonePe) if you want it shown too.
+* **upiQrImage**: upload your UPI QR code to `public/images/upi-qr.png` and set `"upiQrImage": "images/upi-qr.png"`.
+* Leave a value as `""` to hide it.
+
 ## 2. Change a price
 
 File: `src/data/products.json`. Find the product, then its `sizes`:
@@ -107,7 +122,8 @@ All of these are **drafts**. Ask a native speaker to check each one. When a lang
 1. The customer adds jars, fills in name, mobile, address and optional instructions.
 2. The site opens WhatsApp with a ready message: items, sizes, quantities, prices, estimated total, address and instructions.
 3. The customer presses send. You receive it on the business number.
-4. You reply to confirm availability, delivery charges and payment (UPI, etc.).
+4. You reply to confirm availability, delivery charges and the final amount.
+5. The customer pays by UPI to the number shown on the site, and you pack the order after payment arrives.
 
 The website does not save customer details anywhere.
 

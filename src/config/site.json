@@ -5,6 +5,13 @@
   "secondaryTagline": "Recipes from Her Kitchen. Memories in Every Jar.",
   "whatsappNumber": "919344082616",
   "_whatsappNumberFormat": "Country code + number, digits only. Example format: 919XXXXXXXXX (91 for India). Set on 2026-12-20.",
+  "payment": {
+    "_readme": "Customers pay by UPI only after you confirm their order on WhatsApp. upiNumber is the UPI-linked mobile number. Add upiId (e.g. name@bank) and upiQrImage (e.g. images/upi-qr.png in the public folder) when you have them; leave empty to hide.",
+    "upiNumber": "9344082616",
+    "upiId": "",
+    "upiQrImage": "",
+    "apps": "GPay, PhonePe or Paytm"
+  },
   "instagramHandle": "",
   "email": "",
   "city": "Chennai, Tamil Nadu",
